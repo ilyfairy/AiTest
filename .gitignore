@@ -1,0 +1,23 @@
+# Build results
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio files
+.vs/
+*.user
+*.rsuser
+*.suo
+*.userprefs
+
+# Dotnet artifacts
+project.lock.json
+project.fragment.lock.json
+.nuget/
+*.nupkg
+
+# Logs
+*.log
+
+# OS generated
+.DS_Store
+Thumbs.db
