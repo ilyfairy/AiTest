@@ -1,0 +1,10 @@
+<Application x:Class="BlockGame.App.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:converters="clr-namespace:BlockGame.App.Converters">
+    <Application.Resources>
+        <ResourceDictionary>
+            <converters:CellStateToBrushConverter x:Key="CellStateToBrushConverter" />
+        </ResourceDictionary>
+    </Application.Resources>
+</Application>
